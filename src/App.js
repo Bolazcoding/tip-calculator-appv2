@@ -1,25 +1,48 @@
-import logo from './logo.svg';
-import './App.css';
+import { useState } from "react";
+import "./App.css";
+import BillInput from "./BillInput";
 
-function App() {
+export default function App() {
+  const [bill, setBill] = useState(null);
+  const [tipPercent, setTipPercent] = useState("");
+  const [noOfPeople, setNoOfPeople] = useState(null);
+
+  function addBill(e) {
+    setBill(e.target.value);
+  }
+
+  function tipPercentage(e) {
+    setTipPercent(e.target.value);
+  }
+
+  function numOfPeople(e) {
+    setNoOfPeople(e.target.value);
+  }
+
+  function reset() {
+    setBill("0");
+    setTipPercent("");
+    setNoOfPeople("0");
+  }
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <main>
+      <h1 className="head-text">
+        spli <br />
+        tter
+      </h1>
+      <div className="container">
+        <BillInput
+          bill={bill}
+          updateBill={addBill}
+          tipPercent={tipPercent}
+          updateTipPercentage={tipPercentage}
+          noOfPeople={noOfPeople}
+          updateNoOfPeople={numOfPeople}
+          reset={reset}
+        />
+      </div>
+      ;
+    </main>
   );
 }
-
-export default App;
