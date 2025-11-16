@@ -28,8 +28,8 @@ This is a solution to the [Tip calculator app challenge on Frontend Mentor](http
 
 ### Links
 
-- Solution URL: https://github.com/Bolazcoding/faq-accordion-v2
-- Live Site URL: https://mobolaji-faq-accordion-v2.netlify.app/
+- Solution URL: https://github.com/Bolazcoding/tip-calculator-appv2
+- Live Site URL: https://mobolaji-tip-calculator-v2.netlify.app/
 
 ### Built with
 
